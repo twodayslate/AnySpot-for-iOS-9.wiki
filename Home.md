@@ -35,3 +35,7 @@ Hopefully rotation will be better
   
      - (BOOL)spotlightIsInactiveAndRotating;
 
+Since I think Searchlight for iOS 8 had some memory issues these might be of use:
+
+     - (void)clearPurgeableMemoryForNonVisibleTableViewCells;
+     - (void)didReceiveMemoryWarning;
