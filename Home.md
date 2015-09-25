@@ -39,3 +39,9 @@ Since I think Searchlight for iOS 8 had some memory issues these might be of use
 
      - (void)clearPurgeableMemoryForNonVisibleTableViewCells;
      - (void)didReceiveMemoryWarning;
+
+## 9/25
+So sections are expandable and collapsible. News is expandable for example. When you search, mail is as well. It does not show a count, so I might have to add that, and it isn't fully collapsable - it shows a minimum.
+
+![Spotlight Show More](http://i.imgur.com/pX2iCR2.jpg?1)
+
